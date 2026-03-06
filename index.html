@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cilantro Restaurant | Abuja</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+line-height:1.6;
+scroll-behavior:smooth;
+}
+
+header{
+background:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4") center/cover no-repeat;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+header h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 20px;
+margin:10px;
+background:#ff6b35;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.service{
+background:#f4f4f4;
+padding:20px;
+border-radius:8px;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+}
+
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.review{
+background:#fafafa;
+padding:20px;
+border-left:4px solid #ff6b35;
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.social-icons i{
+margin:10px;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>Cilantro Restaurant</h1>
+<p>Authentic Indian Cuisine in Abuja</p>
+
+<a class="btn" href="tel:+234800000000">Call Now</a>
+<a class="btn" href="https://wa.me/234800000000">Chat on WhatsApp</a>
+</div>
+</header>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<p>
+Welcome to Cilantro Restaurant, one of Abuja’s favorite destinations for authentic Indian cuisine.
+We combine traditional recipes, fresh ingredients, and a warm dining atmosphere to create
+an unforgettable culinary experience for every guest. Our focus is on quality service,
+great taste, and customer satisfaction.
+</p>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="service">
+<i class="fa-solid fa-utensils"></i>
+<h3>Dine-In Experience</h3>
+<p>Enjoy a comfortable dining environment with authentic Indian dishes.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-motorcycle"></i>
+<h3>Food Delivery</h3>
+<p>Get your favorite meals delivered fresh and hot to your doorstep.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-bowl-food"></i>
+<h3>Takeaway</h3>
+<p>Order your meals and pick them up quickly for convenience.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-champagne-glasses"></i>
+<h3>Event Catering</h3>
+<p>We provide catering services for weddings, parties, and events.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-pepper-hot"></i>
+<h3>Authentic Indian Cuisine</h3>
+<p>Prepared by skilled chefs using traditional spices and techniques.</p>
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398">
+<img src="https://images.unsplash.com/photo-1605478371310-a9f1e96b4ff4">
+<img src="https://images.unsplash.com/photo-1617191518108-2c6d9e4d9e5a">
+</div>
+
+</section>
+
+<section id="reviews">
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="reviews">
+
+<div class="review">
+<p>“Amazing Indian food! The flavors are authentic and the service was excellent.”</p>
+<strong>– Amina Yusuf</strong>
+</div>
+
+<div class="review">
+<p>“One of the best restaurants in Abuja. Great ambiance and delicious meals.”</p>
+<strong>– David Okeke</strong>
+</div>
+
+<div class="review">
+<p>“The butter chicken and naan bread are incredible. Highly recommended!”</p>
+<strong>– Fatima Bello</strong>
+</div>
+
+</div>
+</section>
+
+<section id="location">
+<h2 class="section-title">Our Location</h2>
+
+<iframe
+src="https://www.google.com/maps?q=Abuja,Nigeria&output=embed"
+width="100%"
+height="300"
+style="border:0;">
+</iframe>
+
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>Phone:</strong> +234 800 000 000</p>
+
+<p>
+<a class="btn" href="https://wa.me/234800000000">WhatsApp Us</a>
+</p>
+
+<p><strong>Email:</strong> info@cilantrorestaurant.com</p>
+
+<p><strong>Address:</strong> Abuja, Nigeria</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="social-icons">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+</div>
+
+<p>© 2026 Cilantro Restaurant</p>
+
+<p style="font-size:12px;">Demo website created for Cilantro Restaurant</p>
+
+</footer>
+
+</body>
+</html>
